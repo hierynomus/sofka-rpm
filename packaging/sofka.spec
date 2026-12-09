@@ -13,11 +13,11 @@
 # SHA256SUMS asset. Bumped in lockstep with Version by
 # scripts/bump-version.sh. Verified in %%prep so a changed-out-from-under-us
 # payload fails the build instead of shipping.
-%global sofka_sha256_x86_64  a7fb33b79586da03679c8e5e61a57a56f704532ef9648e084f4962e21c90a4fa
-%global sofka_sha256_aarch64 b5ee6708bbd9af7e57a98c617ae95f8add40fbb8db26ab38ff0f20becf273a23
+%global sofka_sha256_x86_64  d23368c4f8086d547cf6419e4eb909dfeac15ad3f1a97a1a33864ca08acf307b
+%global sofka_sha256_aarch64 8ada1894d18e9f971d431641befbd312ffacc4c506638aad5d7e620d7f02d245
 
 Name:           sofka
-Version:        0.42.2
+Version:        0.44.1
 # OBS supplies the real release (lp160.N.M); 0 is the openSUSE convention.
 Release:        0
 Summary:        A Kubernetes TUI, reimagined in Rust
@@ -70,6 +70,9 @@ install -Dm 0755 sofka %{buildroot}%{_bindir}/sofka
 %{_bindir}/sofka
 
 %changelog
+* Wed Dec 09 2026 jeroen <jeroen@hierynomus.com> - 0.44.1-0
+- Update to upstream 0.44.1
+
 * Mon Dec 07 2026 jeroen <jeroen@hierynomus.com> - 0.42.2-0
 - Update to upstream 0.42.2
 
